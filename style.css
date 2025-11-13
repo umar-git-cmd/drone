@@ -1,0 +1,452 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+#header {
+  padding: 40px 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.logo-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  h4 {
+    color: #0c76d8;
+  }
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  a {
+    color: black;
+    font-weight: 400;
+    font-size: 12px;
+  }
+
+  button {
+    width: 130px;
+    height: 30px;
+    font-weight: 700;
+    font-size: 11px;
+    color: #eb2d66;
+    background: transparent;
+    border: 1px solid #eb2d66;
+  }
+}
+
+.header-price {
+  display: flex;
+  font-weight: 700;
+
+  select {
+    font-size: 12px;
+    width: 65px;
+    border: none;
+    font-weight: 700;
+    font-size: 12px;
+  }
+}
+
+#hero {
+  padding: 70px 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  h1 {
+    font-weight: 900;
+    font-size: 36px;
+  }
+  p {
+    font-weight: 400;
+    font-size: 16px;
+    margin: 30px 0;
+  }
+  button {
+    width: 244px;
+    height: 57px;
+    font-weight: 900;
+    font-size: 15px;
+    color: white;
+    background: #eb2d66;
+    border: none;
+  }
+}
+
+.hero-content {
+  position: relative;
+}
+
+.drone {
+  position: absolute;
+  top: 60px;
+  left: -100px;
+}
+
+.hero-content-text {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: absolute;
+  top: 60%;
+  right: 50px;
+  color: white;
+
+  p {
+    font-weight: 400;
+    font-size: 12px;
+  }
+
+  a {
+    font-weight: 700;
+    font-size: 12px;
+    color: white;
+  }
+
+  .joke {
+    width: 9px;
+    height: 9px;
+    background: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+
+.btn-div-hero {
+  position: absolute;
+  top: 90%;
+  left: 50px;
+}
+
+#technology-card {
+  padding: 70px 0;
+}
+
+.technology-card {
+  p {
+    font-weight: 400;
+    font-size: 12px;
+    color: #2c3ba0;
+  }
+  .nav-tech-card {
+    display: flex;
+    gap: 25px;
+  }
+  .title-tech-card {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+    margin-bottom: 30px;
+  }
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin-top: 70px;
+
+  input {
+    display: none;
+  }
+}
+
+.telephone {
+  background: white;
+  box-shadow: 0 4px 20px rgb(0, 0, 0, 0.2);
+  width: 270px;
+  height: 487px;
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.img-iphone-x {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-text-iphone-x {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  color: #2c3ba0;
+}
+
+.price-card-iphone {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #0c76d8;
+  ion-icon {
+    font-size: 40px;
+    color: #0c76d8;
+  }
+}
+
+.drone-card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+
+  background: white;
+  box-shadow: 0 4px 20px rgb(0, 0, 0, 0.2);
+
+  width: 270px;
+  height: 487px;
+}
+
+.mavic {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+
+  background: white;
+  box-shadow: 0 4px 20px rgb(0, 0, 0, 0.2);
+
+  width: 270px;
+  height: 487px;
+}
+
+.toy {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+
+  background: white;
+  box-shadow: 0 4px 20px rgb(0, 0, 0, 0.2);
+
+  width: 270px;
+  height: 487px;
+}
+
+#telephone:checked ~ .mavic,
+#telephone:checked ~ .drone-card,
+#telephone:checked ~ .toy {
+  opacity: 0.3;
+  transition: 0.4s;
+}
+
+#mavic:checked ~ .telephone,
+#mavic:checked ~ .drone-card,
+#mavic:checked ~ .toy {
+  opacity: 0.3;
+  transition: 0.4s;
+}
+
+#drone-card:checked ~ .telephone,
+#drone-card:checked ~ .mavic,
+#drone-card:checked ~ .toy {
+  opacity: 0.3;
+  transition: 0.4s;
+}
+
+#toy:checked ~ .telephone,
+#toy:checked ~ .drone-card,
+#toy:checked ~ .mavic {
+  opacity: 0.3;
+  transition: 0.4s;
+}
+
+#telephone ~ .telephone {
+  transform: scale(1.1);
+}
+
+#mavic ~ .mavic {
+  transform: scale(1.1);
+}
+
+#drone-card ~ .drone-card {
+  transform: scale(1.1);
+}
+
+#toy ~ .toy {
+  transform: scale(1.1);
+}
+
+#news-hero {
+  padding: 70px 0;
+}
+
+.box-news {
+  background-color: #e2e4f2;
+  width: 470px;
+  height: 6px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .box-cub {
+    width: 47px;
+    height: 13px;
+    background-color: #9094bb;
+    margin: 0 auto;
+  }
+}
+
+.news-hero {
+  .cards-new {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    img {
+      width: 570px;
+      height: 425px;
+    }
+  }
+}
+/* -------------- */
+
+.man-card {
+  position: relative;
+}
+/* ---- make ------ */
+
+.cards-all {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+#finish-hero {
+  padding: 70px 0;
+}
+
+.title-finish-hero {
+  display: flex;
+  align-items: center;
+  h4 {
+    font-size: 25px;
+  }
+}
+
+.branch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  h1 {
+    font-size: 50px;
+  }
+  p {
+    font-weight: 100;
+  }
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  h1 {
+    font-size: 50px;
+  }
+
+  p {
+    font-weight: 100;
+  }
+}
+
+.customer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  h1 {
+    font-size: 50px;
+  }
+
+  p {
+    font-weight: 100;
+  }
+}
+
+.time {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  h1 {
+    font-size: 50px;
+  }
+
+  p {
+    font-weight: 100;
+  }
+}
+
+.reiting-content {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#footer {
+  background-color: #343a62;
+  padding: 100px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  a {
+    color: white;
+  }
+}
+
+.logo-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+.nav-footer {
+  display: flex;
+  gap: 30px;
+}
+
+.info-nav-footer {
+  display: flex;
+  gap: 20px;
+
+  button {
+    width: 130px;
+    height: 30px;
+    background: transparent;
+    border: 1px solid red;
+    color: red;
+  }
+}
